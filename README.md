@@ -4,7 +4,7 @@ Source code, raw model responses and comparison datasets for
 
 > **What Profile-Based LLM Synthetic Consumers Can and Cannot Replicate: Evidence from a 30-Country Content
 > Survey.** Seungkook Baek (Intellicia) and Hyung-jin Kim (Myongji University). Manuscript for
-> the *Journal of Information Technology Service*.
+> the *Journal of Information Technology Services*.
 
 Profile-based LLM synthetic consumers, personas drawn from the published respondent profile of KOFICE's *2026
 Overseas Hallyu Survey* (30 countries, N = 27,400) rather than digital twins of real respondents, answer three survey questions (overall favorability, recommendation
@@ -17,7 +17,7 @@ non-LLM comparators that use the same information.
 
 | Path | Contents |
 | --- | --- |
-| `paper/` | the manuscript (`Baek_Kim_JCC_manuscript.docx`) and Supplementary Material (`Baek_Kim_JCC_supplementary.docx`), their Markdown sources (`main_part1-3.md`, `supp.md`), references (`refs.json`) and the builder (`build_docx.js`; every results table is read from `results/analysis_final/paper_tables.md`) |
+| `paper/` | the manuscript (`Baek_Kim_JITS_manuscript.docx`) and Supplementary Material (`Baek_Kim_JITS_supplementary.docx`), their Markdown sources (`main_part1-3.md`, `supp.md`), references (`refs.json`) and the builder (`build_docx.js`; every results table is read from `results/analysis_final/paper_tables.md`) |
 | `hallyu_twins/` | the Python package (persona synthesis, prompts, model clients, SSR, networks, evaluation) |
 | `configs/default.yaml` | model identifiers, training cutoffs, settings |
 | `data/pdf_tables/` | **comparison datasets**: values transcribed from the report (`targets_country.csv`; the full 30-country favorability ranking in `targets_xq5_all30.csv`) and the respondent-profile table (`respondent_profile.csv`) |

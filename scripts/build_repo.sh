@@ -9,7 +9,7 @@ cp -r "$SRC/hallyu_twins" "$SRC/configs" "$SRC/scripts" "$SRC/tests" "$SRC/verif
 mkdir -p "$DST/data" && cp -r "$SRC/data/pdf_tables" "$DST/data/"
 mkdir -p "$DST/models" && cp "$SRC/models/README.md" "$DST/models/" 2>/dev/null || true
 cp "$SRC/pyproject.toml" "$SRC/README.md" "$DST/"
-mkdir -p "$DST/paper" && cp "$SRC"/paper/Baek_Kim_JCC_manuscript.docx "$SRC"/paper/Baek_Kim_JCC_supplementary.docx "$SRC"/paper/main_part*.md "$SRC"/paper/supp.md "$SRC"/paper/refs.json "$SRC"/paper/build_docx.js "$DST/paper/"
+mkdir -p "$DST/paper" && cp "$SRC"/paper/Baek_Kim_JITS_manuscript.docx "$SRC"/paper/Baek_Kim_JITS_supplementary.docx "$SRC"/paper/main_part*.md "$SRC"/paper/supp.md "$SRC"/paper/refs.json "$SRC"/paper/build_docx.js "$DST/paper/"
 [ -f "$SRC/LICENSE" ] && cp "$SRC/LICENSE" "$DST/"
 cp "$SRC/.gitignore" "$SRC/.env.example" "$DST/"
 # results: final runs (responses, scored items, run metadata) + analysis tables and figures

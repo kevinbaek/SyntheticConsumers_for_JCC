@@ -1,0 +1,11 @@
+# secrets
+.env
+*.keys
+# caches and large local artefacts
+outputs/
+*.sqlite
+models/*/model.onnx
+models/*/tokenizer.json
+__pycache__/
+.pytest_cache/
+*.egg-info/
