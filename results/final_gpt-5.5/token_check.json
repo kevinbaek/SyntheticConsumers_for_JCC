@@ -1,0 +1,270 @@
+{
+ "summary": {
+  "calls": 32,
+  "api_in": 37173,
+  "offline_in": 37149,
+  "api_out": 10970,
+  "offline_out": 10874,
+  "input_rel_diff": -0.0006456298926640304,
+  "output_rel_diff": -0.008751139471285323,
+  "max_abs_input_diff_per_call": 1
+ },
+ "calls": [
+  {
+   "type": "r1 ssr",
+   "call_id": "P3a|23GER-030-033|ssr|r1",
+   "api_in": 479,
+   "api_out": 564,
+   "offline_in": 478,
+   "offline_out": 561
+  },
+  {
+   "type": "r1 ssr",
+   "call_id": "P3a|10AUS-030-000|ssr|r1",
+   "api_in": 482,
+   "api_out": 578,
+   "offline_in": 481,
+   "offline_out": 575
+  },
+  {
+   "type": "r1 ssr",
+   "call_id": "P3a|23GER-030-094|ssr|r1",
+   "api_in": 480,
+   "api_out": 527,
+   "offline_in": 479,
+   "offline_out": 524
+  },
+  {
+   "type": "r1 ssr",
+   "call_id": "P3a|14CAN-030-067|ssr|r1",
+   "api_in": 482,
+   "api_out": 617,
+   "offline_in": 481,
+   "offline_out": 614
+  },
+  {
+   "type": "r1 ssr",
+   "call_id": "P3a|17ARG-030-086|ssr|r1",
+   "api_in": 480,
+   "api_out": 539,
+   "offline_in": 479,
+   "offline_out": 536
+  },
+  {
+   "type": "r1 ssr",
+   "call_id": "P3a|02JAP-030-053|ssr|r1",
+   "api_in": 480,
+   "api_out": 571,
+   "offline_in": 479,
+   "offline_out": 568
+  },
+  {
+   "type": "r1 ssr",
+   "call_id": "P3a|22SPA-030-017|ssr|r1",
+   "api_in": 480,
+   "api_out": 571,
+   "offline_in": 479,
+   "offline_out": 568
+  },
+  {
+   "type": "r1 ssr",
+   "call_id": "P3a|25TUR-030-021|ssr|r1",
+   "api_in": 483,
+   "api_out": 559,
+   "offline_in": 482,
+   "offline_out": 556
+  },
+  {
+   "type": "r1 dlr",
+   "call_id": "P3a|11PHI-030-072|dlr|r1",
+   "api_in": 1354,
+   "api_out": 79,
+   "offline_in": 1353,
+   "offline_out": 76
+  },
+  {
+   "type": "r1 dlr",
+   "call_id": "P3a|26POL-030-099|dlr|r1",
+   "api_in": 1355,
+   "api_out": 79,
+   "offline_in": 1354,
+   "offline_out": 76
+  },
+  {
+   "type": "r1 dlr",
+   "call_id": "P3a|12SIN-030-006|dlr|r1",
+   "api_in": 1351,
+   "api_out": 79,
+   "offline_in": 1350,
+   "offline_out": 76
+  },
+  {
+   "type": "r1 dlr",
+   "call_id": "P3a|06IND-030-005|dlr|r1",
+   "api_in": 1354,
+   "api_out": 79,
+   "offline_in": 1353,
+   "offline_out": 76
+  },
+  {
+   "type": "r1 dlr",
+   "call_id": "P3a|14CAN-030-089|dlr|r1",
+   "api_in": 1350,
+   "api_out": 79,
+   "offline_in": 1349,
+   "offline_out": 76
+  },
+  {
+   "type": "r1 dlr",
+   "call_id": "P3a|12SIN-030-083|dlr|r1",
+   "api_in": 1350,
+   "api_out": 79,
+   "offline_in": 1349,
+   "offline_out": 76
+  },
+  {
+   "type": "r1 dlr",
+   "call_id": "P3a|17ARG-030-089|dlr|r1",
+   "api_in": 1355,
+   "api_out": 79,
+   "offline_in": 1354,
+   "offline_out": 76
+  },
+  {
+   "type": "r1 dlr",
+   "call_id": "P3a|06IND-030-080|dlr|r1",
+   "api_in": 1356,
+   "api_out": 79,
+   "offline_in": 1355,
+   "offline_out": 76
+  },
+  {
+   "type": "r2",
+   "call_id": "P3a+N3homophily|30SOU-030-028|ssr|r2",
+   "api_in": 2915,
+   "api_out": 616,
+   "offline_in": 2914,
+   "offline_out": 613
+  },
+  {
+   "type": "r2",
+   "call_id": "P3a+N1self|07IND-030-022|ssr|r2",
+   "api_in": 1098,
+   "api_out": 621,
+   "offline_in": 1097,
+   "offline_out": 618
+  },
+  {
+   "type": "r2",
+   "call_id": "P3a+N3homophily|08VIE-030-008|ssr|r2",
+   "api_in": 2840,
+   "api_out": 687,
+   "offline_in": 2839,
+   "offline_out": 684
+  },
+  {
+   "type": "r2",
+   "call_id": "P3a+N1self|04THA-030-023|ssr|r2",
+   "api_in": 1079,
+   "api_out": 611,
+   "offline_in": 1078,
+   "offline_out": 608
+  },
+  {
+   "type": "r2",
+   "call_id": "P3a+N1self|02JAP-030-004|ssr|r2",
+   "api_in": 1041,
+   "api_out": 580,
+   "offline_in": 1040,
+   "offline_out": 577
+  },
+  {
+   "type": "r2",
+   "call_id": "P3a+N1self|13UNI-030-028|ssr|r2",
+   "api_in": 1080,
+   "api_out": 561,
+   "offline_in": 1079,
+   "offline_out": 558
+  },
+  {
+   "type": "r2",
+   "call_id": "P3a+N3homophily|07IND-030-012|ssr|r2",
+   "api_in": 2839,
+   "api_out": 657,
+   "offline_in": 2838,
+   "offline_out": 654
+  },
+  {
+   "type": "r2",
+   "call_id": "P3a+N2random|16BRA-030-028|ssr|r2",
+   "api_in": 2880,
+   "api_out": 617,
+   "offline_in": 2879,
+   "offline_out": 614
+  },
+  {
+   "type": "b2",
+   "call_id": "B2|United Kingdom|k2",
+   "api_in": 843,
+   "api_out": 79,
+   "offline_in": 843,
+   "offline_out": 76
+  },
+  {
+   "type": "b2",
+   "call_id": "B2|Russia",
+   "api_in": 841,
+   "api_out": 125,
+   "offline_in": 841,
+   "offline_out": 122
+  },
+  {
+   "type": "b2",
+   "call_id": "B2|Chile|k2",
+   "api_in": 841,
+   "api_out": 125,
+   "offline_in": 841,
+   "offline_out": 122
+  },
+  {
+   "type": "b2",
+   "call_id": "B2|Canada|k2",
+   "api_in": 841,
+   "api_out": 125,
+   "offline_in": 841,
+   "offline_out": 122
+  },
+  {
+   "type": "b2",
+   "call_id": "B2|Thailand|k2",
+   "api_in": 841,
+   "api_out": 125,
+   "offline_in": 841,
+   "offline_out": 122
+  },
+  {
+   "type": "b2",
+   "call_id": "B2|Taiwan|k1",
+   "api_in": 841,
+   "api_out": 79,
+   "offline_in": 841,
+   "offline_out": 76
+  },
+  {
+   "type": "b2",
+   "call_id": "B2|Italy|k1",
+   "api_in": 841,
+   "api_out": 79,
+   "offline_in": 841,
+   "offline_out": 76
+  },
+  {
+   "type": "b2",
+   "call_id": "B2|Mexico|k1",
+   "api_in": 841,
+   "api_out": 125,
+   "offline_in": 841,
+   "offline_out": 122
+  }
+ ]
+}

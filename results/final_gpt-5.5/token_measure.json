@@ -1,0 +1,46 @@
+{
+ "model": "gpt-5.5",
+ "method": "o200k_base tokenizer (js-tiktoken) on every call, +3 tokens per message and +3 for the reply",
+ "per_type": {
+  "r1_ssr": {
+   "design_calls": 3000,
+   "sampled": 3000,
+   "mean_in": 479.6553333333333,
+   "mean_out": 580.0186666666667,
+   "mean_thinking": 0.0,
+   "sd_in": 2.7376154262829218,
+   "sd_out": 32.53084154391883
+  },
+  "r1_dlr": {
+   "design_calls": 3000,
+   "sampled": 3000,
+   "mean_in": 1352.6553333333334,
+   "mean_out": 76.42933333333333,
+   "mean_thinking": 0.0,
+   "sd_in": 2.7376154262829218,
+   "sd_out": 4.423234814275885
+  },
+  "r2_network": {
+   "design_calls": 2700,
+   "sampled": 2700,
+   "mean_in": 2270.7074074074076,
+   "mean_out": 625.0940740740741,
+   "mean_thinking": 0.0,
+   "sd_in": 846.0194711120341,
+   "sd_out": 41.59471167056548
+  },
+  "b2_direct": {
+   "design_calls": 90,
+   "sampled": 90,
+   "mean_in": 841.3,
+   "mean_out": 85.2,
+   "mean_thinking": 0.0,
+   "sd_in": 0.5859465277082315,
+   "sd_out": 18.4
+  }
+ },
+ "total_calls": 8790,
+ "total_input_tokens": 11703559.0,
+ "total_output_tokens": 3664766.0,
+ "total_thinking_tokens": 0.0
+}
