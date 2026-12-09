@@ -4,7 +4,7 @@ Source code, raw model responses and comparison datasets for
 
 > **What Profile-Based LLM Synthetic Consumers Can and Cannot Replicate: Evidence from a 30-Country Content
 > Survey.** Seungkook Baek (Intellicia) and Hyung-jin Kim (Myongji University). Manuscript for
-> the *Journal of Contents Computing*.
+> the *Journal of Information Technology Service*.
 
 Profile-based LLM synthetic consumers, personas drawn from the published respondent profile of KOFICE's *2026
 Overseas Hallyu Survey* (30 countries, N = 27,400) rather than digital twins of real respondents, answer three survey questions (overall favorability, recommendation
