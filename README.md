@@ -1,4 +1,4 @@
-# SyntheticConsumers_for_JCC
+# SyntheticConsumers
 
 Source code, raw model responses and comparison datasets for
 
