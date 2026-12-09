@@ -1,0 +1,15 @@
+{
+ "r1_input_tokens": 7973310.0,
+ "r1_output_tokens": 2367960.0,
+ "per_call": {
+  "ssr": {
+   "in": 673.93,
+   "out": 634.23
+  },
+  "dlr": {
+   "in": 1983.84,
+   "out": 155.09
+  }
+ },
+ "method": "token-counting endpoint, 100 random calls per mode"
+}

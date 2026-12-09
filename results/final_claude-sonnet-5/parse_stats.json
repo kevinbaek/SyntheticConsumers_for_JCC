@@ -1,0 +1,11 @@
+{
+ "valid_item_rows": {
+  "Twins DLR": 45000,
+  "Twins SSR": 45000,
+  "Twins SSR (network subsample, round 1)": 13499,
+  "Twins SSR + N1 self-reflection": 13499,
+  "Twins SSR + N2 random network": 13499,
+  "Twins SSR + N3 homophily network": 13499
+ },
+ "dropped_rows": 0
+}

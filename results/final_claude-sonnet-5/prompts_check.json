@@ -1,0 +1,14 @@
+{
+ "r1": {
+  "calls": 6000,
+  "prompt_matches_cached_response": 6000
+ },
+ "r2": {
+  "calls": 2700,
+  "prompt_matches_cached_response": 2700
+ },
+ "b2": {
+  "calls": 90,
+  "prompt_matches_cached_response": 90
+ }
+}

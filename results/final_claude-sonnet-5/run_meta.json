@@ -1,0 +1,14 @@
+{
+ "model": "claude-sonnet-5",
+ "model_id": "claude-sonnet-5",
+ "cutoff": "2026-01",
+ "n_per_country": 100,
+ "k": 3,
+ "n_network": 30,
+ "b2_reps": 3,
+ "calls": 8790,
+ "errors": 0,
+ "usage": {},
+ "minutes": 4.3,
+ "embedding": "openai"
+}

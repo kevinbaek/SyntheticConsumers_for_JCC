@@ -1,0 +1,46 @@
+{
+ "model": "claude-sonnet-5",
+ "method": "Anthropic token-counting endpoint on a random sample per call type",
+ "per_type": {
+  "r1_ssr": {
+   "design_calls": 3000,
+   "sampled": 150,
+   "mean_in": 674.0533333333333,
+   "mean_out": 638.5866666666667,
+   "mean_thinking": 0.0,
+   "sd_in": 3.0784989127098217,
+   "sd_out": 54.65445229398567
+  },
+  "r1_dlr": {
+   "design_calls": 3000,
+   "sampled": 150,
+   "mean_in": 1983.4266666666667,
+   "mean_out": 155.25333333333333,
+   "mean_thinking": 0.0,
+   "sd_in": 3.194467439530762,
+   "sd_out": 4.858239278677914
+  },
+  "r2_network": {
+   "design_calls": 2700,
+   "sampled": 150,
+   "mean_in": 2662.9533333333334,
+   "mean_out": 685.48,
+   "mean_thinking": 0.0,
+   "sd_in": 926.9106417677069,
+   "sd_out": 67.73907980872882
+  },
+  "b2_direct": {
+   "design_calls": 90,
+   "sampled": 90,
+   "mean_in": 1183.9,
+   "mean_out": 153.61111111111111,
+   "mean_thinking": 0.0,
+   "sd_in": 1.5989579940281944,
+   "sd_out": 4.1384227925474875
+  }
+ },
+ "total_calls": 8790,
+ "total_input_tokens": 15268965.0,
+ "total_output_tokens": 4246141.0,
+ "total_thinking_tokens": 0.0
+}
