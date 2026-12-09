@@ -1,0 +1,19 @@
+{
+ "model": "gemini-3.1-pro",
+ "model_id": "gemini-3.1-pro-preview",
+ "cutoff": "2025-01",
+ "n_per_country": 100,
+ "k": 3,
+ "n_network": 30,
+ "b2_reps": 3,
+ "calls": 8790,
+ "errors": 0,
+ "usage": {
+  "input": 11565170,
+  "output": 3737686,
+  "thinking": 7155122,
+  "calls": 8790
+ },
+ "minutes": 70.0,
+ "embedding": "openai"
+}
